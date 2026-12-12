@@ -1,7 +1,7 @@
 [README (2).md](https://github.com/user-attachments/files/36264961/README.2.md)
 <div align="center">
 
-# ✨ MacShell · All of One
+# ✨ · Shell All of One
 
 ### One shell for Hyprland with **14 themes**. Switch between them in a second.
 
