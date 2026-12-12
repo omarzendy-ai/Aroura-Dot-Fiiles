@@ -394,7 +394,6 @@ If you want to share it, link to the original repository. If you want to change 
 ## 🙏 Credits and license
 - Themes, Apollo, Android 17 and Morning & Evening: **OmarZendy**.
 - Windows 11 icons (GPL-3.0), AOSP mouse (Apache-2.0), Smooch Sans font (OFL), and emoji data from [gemoji](https://github.com/github/gemoji) (MIT).
-> Check the original project's license before publishing, and add a `LICENSE` file to the repo.
 
 <div align="center">
 
