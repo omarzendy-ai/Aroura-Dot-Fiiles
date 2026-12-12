@@ -59,4 +59,12 @@ View The Shell
 
 Liquid Glass Bar
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/33e6a983-6e82-4d32-902e-a8439394f0fb" />
+---------------------------------------------------------new----------------------------------------------------------------------
 
+<img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/c16e70e9-7dfe-4387-8fde-f3804b242152" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b9dd4897-aa96-4f82-a330-ce8e187e6398" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2eeeaf3c-2126-4a71-bb03-1ba834d1f67b" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b9be7d82-a432-4123-a10c-889aafcbca54" />
