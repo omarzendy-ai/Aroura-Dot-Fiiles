@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/36264913/README.1.md)
+[README (2).md](https://github.com/user-attachments/files/36264961/README.2.md)
 <div align="center">
 
 # ✨ MacShell · All of One
@@ -379,13 +379,21 @@ When reporting a problem, include the log output and your Hyprland and Quickshel
 
 ---
 
+## ⚠️ Attribution notice
+
+This shell and its themes are the work of **OmarZendy**. Please:
+
+- **Do not present this shell as your own work**, or credit it to anyone else.
+- **Do not rename it** or republish it under another name.
+- Keep this README, the credits below and the developer name in every copy or fork.
+
+If you want to share it, link to the original repository. If you want to change or reuse parts of it, ask the developer first.
+
+---
+
 ## 🙏 Credits and license
-
-- Base: [MacShell](https://github.com/0-ss/MacShell) · the Liquid Glass shader and shell core.
 - Themes, Apollo, Android 17 and Morning & Evening: **OmarZendy**.
-- macOS icons: [Scrimas/MacOS-Like](https://github.com/Scrimas/MacOS-Like).
 - Windows 11 icons (GPL-3.0), AOSP mouse (Apache-2.0), Smooch Sans font (OFL), and emoji data from [gemoji](https://github.com/github/gemoji) (MIT).
-
 > Check the original project's license before publishing, and add a `LICENSE` file to the repo.
 
 <div align="center">
