@@ -1,70 +1,395 @@
-MacShell & Custom Hyprland Shells 🍎🌌
-A collection of custom desktop shells built with QuickShell for Hyprland on Arch Linux. This repository includes 3 distinct shells merged into one launcher, ranging from ultra-lightweight performance setups to original custom-built designs.
+[README.md](https://github.com/user-attachments/files/36264887/README.md)
+<div align="center">
 
-(Note: The base MacShell was originally created by another developer, while I completely modified it and built the other two shells from scratch.)
+# ✨ MacShell · All of One
 
-🎨 Included Themes & Shells (In Order)
-1. MacShell Classic (Ultra-Lightweight & Fast)
-Overview: A heavily stripped-down and optimized classic macOS-style shell designed for maximum speed and minimal resource usage.
+### شِل واحد لـ Hyprland بـ **14 ثيم**، بدّل بينهم في ثانية
 
-Liquid Glass & Performance: Features a lightweight, bug-free Liquid Glass effect. Tested directly on older hardware like Intel HD 4600—runs smoothly with zero issues.
+زجاج Liquid Glass · سماء متحركة · كلمات أغاني على الشاشة · ستايل macOS وWindows وAndroid · Game Mode وConsole Mode
 
-Built-in Features: Includes Spotlight search, Clipboard manager, and a Wallpaper Changer, all powered by and integrated into QuickShell scripts.
+![Hyprland](https://img.shields.io/badge/Hyprland-0.55%2B-58E1FF?style=for-the-badge)
+![Quickshell](https://img.shields.io/badge/Quickshell-0.3.x-8A7CFF?style=for-the-badge)
+![Qt](https://img.shields.io/badge/Qt-6.5%2B-41CD52?style=for-the-badge)
+![Themes](https://img.shields.io/badge/Themes-14-FF6AA2?style=for-the-badge)
 
-Troubleshooting: If you run into any minor bugs or path issues, please try to troubleshoot and fix them on your own first.
+<!-- حط هنا صورة أو GIF للثيمات: ![Preview](screenshots/preview.png) -->
 
-2. Omar-Shell (Custom Design from Scratch)
-Overview: An original theme built entirely from scratch based on my own vision and design philosophy.
+</div>
 
-Visuals & Performance: Slightly heavier than MacShell Classic, featuring a clean aesthetic, subtle blur, and a heavy Liquid Glass look.
+---
 
-Features: Minimalist feature set focused on looks, highlighted by a smooth App Launcher that pops up from the bottom with sleek, simple animations.
+## 📖 المحتويات
 
-3. Aroura-Shell (Full Custom Experience)
-Overview: A complete, standalone shell built 100% by me without any external templates—a bit eccentric and unique (yes, I'm a weirdo, appreciate the hard work! 😄).
+- [إيه هو MacShell؟](#-إيه-هو-macshell)
+- [الثيمات في لمحة](#-الثيمات-في-لمحة)
+- [التثبيت](#-التثبيت)
+- [تبديل الثيمات والاختصارات](#-تبديل-الثيمات-والاختصارات)
+- [شرح كل ثيم](#-شرح-كل-ثيم)
+- [مميزات مشتركة](#-مميزات-مشتركة-في-كل-الثيمات)
+- [حل المشاكل](#-حل-المشاكل)
+- [الشكر والترخيص](#-الشكر-والترخيص)
 
-Features & Aesthetics:
+---
 
-Custom Control Center
+## 💡 إيه هو MacShell؟
 
-Built-in Wallpaper Changer & Clipboard manager
+شِل كامل بيستبدل البار والدوك والإشعارات في Hyprland بحاجة واحدة بتشتغل في **Quickshell process واحد**. مش مجرد ثيم واحد: فيه **14 شكل مختلف** (من macOS لـ Windows XP لـ Android 17)، كل واحد بإعداداته وشكله، وتبدّل بينهم بضغطة.
 
-Integrated App Launcher
+الأساس هو Liquid Glass: زجاج بيكسر اللي وراه ويبلوره في الوقت الحقيقي، وبياخد ألوانه من الخلفية.
 
-Signature visual touches including a custom glowing logo designed from scratch.
+---
 
-Hardware Compatibility: Relatively lightweight and runs very smoothly on both modern and older integrated GPUs (such as Intel HD 4600 and Intel UHD 620).
+## 🎨 الثيمات في لمحة
 
-🚀 Unified Launcher & Installation
-All 3 interfaces have been merged together into a single unified launcher for easy switching.
+| # | الثيم | الفكرة |
+|---|---|---|
+| 1 | 🍎 **Classic** | ستايل macOS Tahoe: Menu bar وDock |
+| 2 | 🔲 **Omar Glass** | إطار زجاجي رفيع حوالين الشاشة |
+| 3 | 🎈 **Float Bar** | بار عائم صغير تحت |
+| 4 | ⛩️ **Audo Shell** | تاسك بار طويل وكلمة يابانية |
+| 5 | 🎵 **Omar Fizer** | بار ساعة فوق وكلمات الأغنية على الشاشة |
+| 6 | ⬛ **Tacit** | نوتش واحد في أعلى الشاشة |
+| 7 | 🌶️ **Cute Chili** | خفيف وزجاجي بألوان باستيل |
+| 8 | 🟦 **Windows XP** | Luna الكلاسيكي |
+| 9 | 🪟 **Y2K wind os** | ستايل Windows 7 |
+| 10 | 🪟 **Windows 11** | تاسك بار في النص وقايمة Start |
+| 11 | 🪨 **Kaijoe** | جزيرة عائمة ألوانها من الخلفية |
+| 12 | 🚀 **Apollo** | كبسولة زجاجية بمعلومات الجهاز |
+| 13 | 🤖 **Android 17 (Andronium)** | بار خفيف بأشكال vector |
+| 14 | 🌅 **Morning & Evening** | دوك بسماء وبحر ونار وساكورا |
 
-Installation Script: There is an install.sh / setup.sh script included in the repository. I haven't fully verified if it works out-of-the-box on every setup—if you fix or improve the install script, please submit it in the GitHub Issues! I'll reach out, share my Discord with you, and thank you personally for fixing it.
+---
 
-Thank you for reading this description and checking out the project!
+## 🚀 التثبيت
 
-View The Shell 
+### المتطلبات
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6c75a559-d195-4133-8fc8-3b1850364ac4" />
+| المطلوب | ملاحظة |
+|---|---|
+| **Hyprland 0.55+** | بإعداد **Lua** (`~/.config/hypr/hyprland.lua`) |
+| **Quickshell 0.3.x** | بدعم Wayland وHyprland وScreencopy وPipewire وUPower وMpris |
+| **Qt 6.5+** | مع `qt6-declarative` و`qt6-wayland` و`qt6-shadertools` و`qt6-svg` |
+| أيقونات | Papirus أو أي ثيم أيقونات لـ Qt |
 
-<img width="700" height="164" alt="image" src="https://github.com/user-attachments/assets/43c14186-4abc-43ef-b2cc-6de876d44041" />
+اختياري (لو ناقص، الميزة بس بتتعطل): `grim` و`slurp` للسكرين شوت، `wf-recorder` لتسجيل الفيديو، `cliphist` و`wl-clipboard` للحافظة، `brightnessctl` للسطوع، `NetworkManager` و`bluez` للواي فاي والبلوتوث، `hyprpicker` لاختيار اللون، `awww`/`swww` لتغيير الخلفية، `cava` لموجات الصوت.
 
+### الخطوات
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/278e4796-e02d-4416-9877-f3820f21e894" />
+```bash
+# 1) فك الضغط
+cd ~/Downloads
+unzip apollo_shell_v5_155.zip
+cd MacShell-0.0.5-omar
 
+# 2) أول مرة: بيركّب الحزم والاختصارات ويشغّل الشيل
+bash setup.sh
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2a32c964-f3d1-435d-aaa1-3a95860f8ab5" />
+# لو الحزم متركبة قبل كده
+bash setup.sh --no-deps
+```
 
+**التحديث لنسخة أحدث:**
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f22383b8-970a-442f-af0a-81ce0b22695d" />
+```bash
+cd ~/Downloads && rm -rf apollo_155 && unzip -q apollo_shell_v5_155.zip -d apollo_155 && bash apollo_155/MacShell-0.0.5-omar/install-v5_155.sh
+```
 
-Liquid Glass Bar
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/33e6a983-6e82-4d32-902e-a8439394f0fb" />
----------------------------------------------------------new----------------------------------------------------------------------
+**خيارات `setup.sh`:**
 
-<img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/c16e70e9-7dfe-4387-8fde-f3804b242152" />
+| الخيار | بيعمل إيه |
+|---|---|
+| `--no-deps` | يتخطى تثبيت الحزم |
+| `--no-hypr` | ميلمسش إعداد Hyprland |
+| `--no-start` | ميشغّلش الشيل في الآخر |
+| `--hypr-file ملفك.lua` | يستخدم ملف Hyprland بتاعك ويضيف عليه |
+| `--light-blur` | بلور خفيف لو الكارت ضعيف |
+| `--opacity` | يخلي النوافذ معتمة ماعدا الترمنال ومدير الملفات |
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b9dd4897-aa96-4f82-a330-ce8e187e6398" />
+الأمان: بيعمل نسخة احتياطية من `hyprland.lua` قبل ما يعدّل، ولو لقى خطأ بيرجّع الأصلي. وتقدر تشغّله تاني بدون ما يكرّر البلوك.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2eeeaf3c-2126-4a71-bb03-1ba834d1f67b" />
+> ⚠️ الشيل **بيستبدل** أي بار أو دوك أو إشعارات تانية. اقفل waybar وdunst وmako وswaync قبل التشغيل.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b9be7d82-a432-4123-a10c-889aafcbca54" />
+---
+
+## ⌨️ تبديل الثيمات والاختصارات
+
+**تبديل الثيم:** `Settings → Appearance → Shell theme`، أو `Super + P` عشان يلف على الثيمات.
+
+| الاختصار | الوظيفة |
+|---|---|
+| `Alt + Space` | لانشر الثيم الشغال (أو Spotlight) |
+| `Super + P` | الثيم اللي بعده |
+| `Super + W` | تغيير الخلفية |
+| `Super + Alt + C` | تاريخ الحافظة |
+| `Super + .` | الإيموجي |
+| `Alt + Tab` | تبديل النوافذ |
+| `Print` | سكرين شوت لمنطقة |
+| `Shift + Print` | سكرين شوت للشاشة كلها |
+| `Ctrl + Print` | سكرين شوت للنافذة الحالية |
+| `Super + O` | Game Mode يدوي |
+| `Super + G` | Console Mode |
+| `Super + Shift + B` | تشغيل / إيقاف بلور Hyprland |
+| `Super + Tab` | لانشر Audo |
+| `Super + ↑` | مركز التحكم (Cute Chili) |
+
+لو اختصار منهم متعارض مع حاجة عندك، `setup.sh` بيعمل تعليق على سطرك القديم بدل ما يمسحه ويقولك رقم السطر.
+
+---
+
+## 🧩 شرح كل ثيم
+
+### 🍎 Classic
+
+ستايل macOS Tahoe كامل.
+
+- **Menu bar وDock** بزجاج Liquid Glass بيكسر الخلفية في الوقت الحقيقي.
+- **معاينة النوافذ** لما تقف على أيقونة في الدوك.
+- **Spotlight** للبحث، **Control Center**، **Alt+Tab**.
+- **حافظة وإيموجي** ببحث.
+- **سكرين شوت وتسجيل شاشة**، واختيار ألوان، وNight Shift.
+- ثيم الأيقونات Omar-Icons ممكن يتطبق على الكلاسيك بس.
+
+---
+
+### 🔲 Omar Glass
+
+إطار زجاجي رفيع حوالين الشاشة، وفي نص الحافة السفلية **بروز** صغير.
+
+- البروز فيه أيقونات التطبيقات المفتوحة والساعة.
+- `Alt + Space` بيكبّر البروز لفوق ويحوّله **لانشر** (بحث وشبكة تطبيقات).
+- كليك يمين على أيقونة → "Keep in Omar dock" عشان تثبتها.
+- ⚙️ محتاج layer rule باسم `omarglass` للبلور (موجودة في `hyprland-omar.lua.txt` ويركّبها `setup.sh`).
+
+---
+
+### 🎈 Float Bar
+
+بار عائم صغير تحت الشاشة.
+
+- اللوجو، وزر Search، والتطبيقات المفتوحة والمثبتة، والساعة والصوت والواي فاي.
+- اللانشر: بحث وشبكة تطبيقات. لو كتبت كلمة مش تطبيق، بيدور عليها **على الويب**.
+- **زر الطاقة:** Restart وShut down وLock وCaffeine (إبقاء الشاشة شغالة) وبحث النظام.
+- **زر الخلفيات** أيقونته بتسود على الخلفية الفاتحة وبتنور بلون الخلفية.
+- زجاج **Normal Blur** أو **Apple Liquid Glass**، مع تحكم في الشفافية والتقويس والحجم والمسافة.
+- أي قايمة بتتقفل بكليك في أي مكان تاني أو `Esc`.
+
+---
+
+### ⛩️ Audo Shell
+
+تاسك بار **طويل** تحت زي Windows 10، لكن بزجاج Liquid Glass.
+
+- زر اللانشر هو **كلمة يابانية** مرسومة بالأشكال (من غير ما تنزّل خط). بتنور بألوان الخلفية لما اللانشر يتفتح.
+- خط متوهج حوالين البار بلون الخلفية.
+- لانشر بستايل Windows 10: شريط جانبي (القايمة، الإعدادات، القفل، الطاقة)، قايمة أبجدية، وتطبيقاتك المثبتة كمربعات.
+- السهم بيفتح الـ tray وكل النوافذ المفتوحة. الصوت: كليك للوحة الصوت وعجلة الماوس للتحكم.
+- الساعة 12 ساعة، وحجم الأيقونات من إعدادات Audo.
+- `Super + Tab` أو `qs -c MacShell ipc call audo toggle`.
+
+---
+
+### 🎵 Omar Fizer
+
+بار زجاجي رفيع فوق، فيه الساعة بس. والجمال كله في **كلمات الأغاني**.
+
+- **كلمات الأغنية الشغالة** تظهر كبيرة في نص الشاشة، والجزء اللي اتغنّى بينوّر، ونقط بتمشي على الكلمات.
+- بتشتغل مع أي مشغّل: Spotify وFirefox وChrome وmpv وVLC.
+- الكلمات تتجاب من LRCLIB وNetEase وlyrics.ovh وتتحفظ في `~/.cache/macshell/lyrics`. الأغاني العربي بتظهر عربي والإنجليزي إنجليزي. محتاج نت.
+- لما تقف على البار بيتحوّل **مركز تحكم**: صوت الجهاز والميكروفون وLock وRestart وLog out وDo Not Disturb وCoffee mode. (Restart وLog out بيطلبوا كليك تاني.)
+- خط متوهج بلون الخلفية، وشكل البار: Liquid Glass أو Clear glass أو لون من الخلفية.
+- طول البار بتغيّره بسحب الطرفين (دبل كليك يرجّعه).
+- اللانشر بينزل من البار بـ `Alt + Space`.
+
+---
+
+### ⬛ Tacit
+
+**نوتش واحد** في أعلى الشاشة، مستوحى من Tacit desktop. ومفيش أيقونات ثقيلة: كلام وخطوط رفيعة.
+
+- في الراحة: الساعة بس، ولما فيه موسيقى يظهر غلاف الألبوم وموجة صغيرة. الإشعار الجديد بيتقال في سطر وبيهدى.
+- الوقوف على النوتش بيفتحه: مشغّل الموسيقى (غلاف وعنوان وتقدم وتالي وسابق) وشريط صوت وأزرار: Search وLock وSilent وCoffee وSettings.
+- `Alt + Space`: **بحث** بيلاقي التطبيقات والإعدادات والملفات، **وبيحسب** (اكتب `12*7+3`)، وأي حاجة تانية يديها للويب.
+- **Dock اختياري** تحت، بشكل منفصل عن النوتش: Frost أو Liquid Glass أو Glass + boxes. الأيقونات بتكبر تحت المؤشر زي macOS.
+- فتح على الوقوف أو على الكليك، وساعة 12 ساعة، وبحث ملفات.
+
+---
+
+### 🌶️ Cute Chili
+
+ثيم **فاتح وزجاجي** ببار رفيع وألوان باستيل.
+
+- بار واحد رفيع فوق: واي فاي وصوت، ونقط الـ workspaces والاسم في النص، والساعة والتاريخ والبطارية.
+- **مركز تحكم** (كليك على البار أو `Super + ↑`): قوايم واي فاي وبلوتوث، صوت وسطوع، Focus، أزرار سريعة (Do Not Disturb، الضوء الليلي، إبقاء الشاشة)، وبطارية ووضع الطاقة.
+- Dock تحت ممكن يستخبى.
+- **إعدادات خاصة بيه** (كليك يمين على سطح المكتب، أو `Super + كليك يمين`): Light / Dark navy / Dark black / Auto، لون مميز، خلفية، زجاج، ودوك وبار.
+- إعداداته في `~/.config/navashell/settings.json`.
+
+---
+
+### 🟦 Windows XP
+
+Luna الكلاسيكي بالأزرق والأخضر.
+
+- تاسك بار أزرق بعرض الشاشة، وزر **start** أخضر بالعلم.
+- Quick Launch للتطبيقات المثبتة، وزر لكل نافذة مفتوحة (الضغط على النشطة يصغّرها).
+- **قايمة Start** بعمودين: اسمك فوق، التطبيقات على الأبيض، والأماكن (My Documents وMy Pictures وMy Computer وControl Panel…) على الأزرق الفاتح، وAll Programs وLog Off وTurn Off Computer.
+- **Turn Off Computer** بشاشة XP المعتمة: Stand By وTurn Off وRestart وCancel.
+- tray وصوت وشبكة وساعة، مع لوحة Quick Settings.
+- أيقونات XP ومؤشر ماوس XP متضمنين.
+
+---
+
+### 🪟 Y2K wind os (ستايل Windows 7)
+
+تاسك بار **زجاجي لامع** تحت، متبلور من Hyprland.
+
+- كرة Start مدورة (تقدر تحط صورتك بدلها في `~/.config/macdock/y2k-orb.png`).
+- زر مربع زجاجي لكل تطبيق مثبّت أو مفتوح، مع **معاينة النوافذ** عند الوقوف.
+- كليك على التطبيق: يشغّله أو يجيبه قدام أو يصغّره. ولو فيه أكتر من نافذة بيلفّ عليهم.
+- اسحب الأيقونات لترتيبها، وكليك يمين: النوافذ وتثبيت وإغلاق.
+- شريط رفيع في أقصى اليمين لإظهار سطح المكتب.
+- إشعارات بشكل **بالونات Windows 7** فوق الـ tray، ومؤشر ماوس Windows 7، وتقويم وإعدادات خاصة.
+
+---
+
+### 🪟 Windows 11
+
+تاسك بار **في النص** وقايمة Start بتاعة Windows 11.
+
+- زر Start وقايمة فيها بحث ومثبّتات وموصى بها وكل التطبيقات والطاقة.
+- كليك على الساعة: **مركز الإشعارات** (السجل وDo not disturb وClear all). وإشعارات Windows 11.
+- كليك على أيقونة: تشغيل / إحضار / تصغير، وكليك الوسط يفتح نسخة جديدة.
+- **نافذة إعدادات خاصة** (كليك يمين على البار): الوضع داكن/فاتح، لون التمييز من الخلفية، الشفافية والبلور، حجم البار ومكانه (تحت أو فوق)، صندوق البحث، نقط التشغيل، وgrain.
+- قوايم كليك يمين بشكل Windows 11، وأيقونات Windows 11 ومؤشر AOSP متضمنين.
+- البلور من Qt نفسه، فمش محتاج بلور Hyprland.
+- خيار "No space around windows" بيخلي النوافذ تلزق في التاسك بار.
+
+---
+
+### 🪨 Kaijoe (Pebble)
+
+**جزيرة عائمة** واحدة (تحت أو فوق): زر طاقة كلوجو، وبحث، وساعة، وشبكة وصوت وبطارية.
+
+- كل الألوان من الخلفية: البار غامق، وزر الطاقة والصناديق فاتحة، والأيقونات من نفس اللون. أو لوحة ثابتة (Brown / Blue / Green / Pink / Purple / Orange).
+- **ضوء جاري** حوالين الحافة، وضوء تحت الماوس، وتوهج تحت البار.
+- بتصغر لساعة بعد ثانيتين، وتفتح لما الماوس يجي. والساعة بتتحول لنقط الـ workspaces وقت التبديل.
+- قايمة اللوجو: اسمك وصورتك والتطبيقات المفضلة والخلفيات والقفل.
+- لانشر وحافظة وسلكتور خلفيات وإشعارات بنفس الشكل.
+- صفحات إعدادات: Shell وTheme وBar & Dock وWallpapers وWi-Fi وApps وAccount وNotifications وAbout.
+- **Light mode** يوقف كل التأثيرات للجهاز الضعيف.
+- إعداداته في `~/.config/kaijoeshell/settings.json`.
+
+---
+
+### 🚀 Apollo
+
+**كبسولة زجاجية** عائمة، من تصميم OmarZendy.
+
+- فيها اللوجو واسمك، واستهلاك **GPU / CPU / RAM** (الأرقام بتتحرك بنعومة، والتعبئة بتميل للبرتقالي لما يعلى الحمل) والساعة.
+- البار **بيميل ناحية الماوس** كأنه صورة قريبة منك، وضوء ناعم بيتبع المؤشر.
+- لونه من الخلفية، أو أحد درجاتها، أو لون من عندك.
+- **5 لوجوهات** مرسومة vector: Flower وPinwheel وPetals وSparkles وClover، أو أيقونتك PNG/SVG.
+- **الـ workspaces قطرة ماء:** النقطة المضيئة بتسحب اللي حواليها، وبتهتز لما توصل، والصف كله بيتمايل زي سائل.
+- إشعارات بنفس الزجاج، وورق متساقط، ولانشر (`Alt + Space`) وسلكتور خلفيات (`Super + W`) بنفس الشكل.
+- كليك على اللوجو: توهج وبتفتح إعدادات الثيم. البار ممكن يتحط تحت.
+- إعداداته في `~/.config/apolloshell/settings.json`.
+
+---
+
+### 🤖 Android 17 (Andronium)
+
+ثيم **خفيف جداً** من غير بلور: كله أشكال vector، فمفيش تبكسل.
+
+- بار فوق أو دوك تحت، بـ **9 أشكال**، و**6 تعبئات** من الخلفية، وضوء ناعم بلون من اختيارك.
+- **وضع التعديل:** اسحب أي عنصر على البار أو لسطح المكتب أو لتري "Hidden".
+- شعار وردة رباعية بتتفتح عند الوقوف (Bloom / Spin / Pulse)، والكليك عليها يفتح إعدادات الثيم.
+- ساعة كبيرة على سطح المكتب بخطوط طويلة، وليها مكانها وحجمها وألوانها.
+- **إيكولايزر** (خطوط رفيعة أو كبسولات) وقت الموسيقى.
+- **حتى 20 workspace** بعشرة أساليب، و**10 أنيميشن** للتبديل: Glide وBloom وShutters وPetals وRipples وAurora وEqualizer وIris وDots وLight split.
+- **20 شكل جاهز** تختار منهم.
+- **كلمات الأغاني على سطح المكتب** (مقفولة افتراضياً): صفوف من 3 أو 4 كلمات بتدخل مع الغنا، بأنيميشن وخطوط عربية وألوان من الخلفية، وتكتب الحروف مع الأغنية.
+- إعداداته في `~/.config/androidshell/settings.json`.
+
+---
+
+### 🌅 Morning & Evening
+
+**دوك زجاجي بسماء حية.**
+
+- **تسع أشكال:** Summer and sea، Autumn (ورق بيقع)، Winter (تلج)، Clouds، Embers (جمر وشرر)، Fire (حطب ولهب)، Sakura، Yellow flowers، Forest.
+- جوه الدوك: سماء بتتغير مع الوقت (صباح / غروب / ليل)، شمس أو قمر، سحاب وضباب، نجوم بتلمع، وبحر بموجتين.
+- أيقونات الدوك: Start وFiles وBrowser وTerminal وMusic وCode وSettings. والتطبيقات المفتوحة في صندوق جنبهم، وصندوق للأغنية أو للطقس.
+- **ساعة في نص سطح المكتب:**
+  - *Card*: كارت زجاجي.
+  - *Better clock*: أرقام زجاج مفرّغة بتظهر جواها المشهد (نار أو ساكورا أو غابة…)، وليها Scene size وBlur وNumber weight.
+- **Clear buttons:** أزرار شفافة من غير أي لون، بشكل *Glass* (بلور ومنحنى) أو *Flat* (حافة رفيعة).
+- أزرار وحاويات بيبان وراها الورق المتساقط.
+- **شاشة الطاقة:** Lock وShut down وRestart وLog out بزجاج، بتطلع من الجنب فوق بعض. الثلاثة الأخيرين محتاجين ضغطتين. على الدوك أو في اللانشر (Settings → Bar → Power button on the bar).
+- **قايمة تطبيقات** بصفحات 6×3 بتتحرك يمين وشمال وبحث زجاجي.
+- **منتقي خلفيات** بكروت 3D والمفضلة وأنيميشن.
+- **ترتيب الدوك بالسحب** (Settings → Layout → Arrange the dock).
+- **10 خانات** لحفظ شكلك (Saved themes). والـ Reset مش بيمسحها.
+- إعدادات Dark أو Light، وإخفاء البار (Auto / Smart)، وSunset mouse متضمن.
+- إعداداته في `~/.config/dayshell/settings.json`.
+
+---
+
+## 🎮 مميزات مشتركة في كل الثيمات
+
+- **Game Mode:** أول ما أي نافذة تفضل fullscreen (Minecraft أو Steam أو Wine…)، الشيل **بيقفل نفسه** بالكامل ويوفر المعالج، وتظهر رسالة صغيرة. بيرجع بعد مدة ما تقفل اللعبة. يدوي: `Super + O`.
+- **Console Mode (`Super + G`):** واجهة زي PS4 على سطح المكتب: Library (ألعاب الجهاز) وCloud وApps وSettings. بتفتح بضغطة طويلة على زر PS/Xbox في الدراعة، وتشتغل بالدراعة أو الكيبورد.
+- **الحافظة والإيموجي** و**السكرين شوت** و**تسجيل الشاشة** و**Alt+Tab** و**Control Center**.
+- **تبديل Dark / Light** للنظام كله (GTK وQt وChrome).
+
+---
+
+## 🛠️ حل المشاكل
+
+| المشكلة | الحل |
+|---|---|
+| الزجاج مسطح من غير كسر للخلفية | `qsb` ناقص. ركّب `qt6-shadertools`، وشوف: `qs -c MacShell log \| grep -i -E "liquid glass\|shader"` |
+| الزجاج مش بيبلور | فعّل blur في إعداد `decoration` في Hyprland، وتأكد إن layer rules اتركبت: `bash setup.sh --no-deps` |
+| مفيش خلفية في الزجاج | الخلفية متتعرفتش. اختارها من منتقي الخلفيات (`Super + W`) |
+| أيقونات فاضية | مفيش ثيم أيقونات لـ Qt. ركّب Papirus واضبطه بـ `qt6ct` |
+| مفيش إشعارات | برنامج تاني ماسك الإشعارات. `systemctl --user disable --now dunst` (أو mako / swaync) |
+| الاختصارات مش شغالة | شغّل `bash setup.sh --no-deps` وراجع تعليقات `hyprland.lua` |
+| Alt+Tab أو Log Out مش شغالين | مش على Hyprland 0.55+ بإعداد Lua |
+| الشيل وقع بـ `invalid object` | افتح الألعاب بسرعة مع التقاط النوافذ شغّال. قفل **Live window capture** و**Real-time glass** من الإعدادات |
+| الشيل بطيء على جهاز ضعيف | `bash setup.sh --light-blur`، أو Game Mode، أو ثيم Android 17 (من غير بلور) |
+| ثيم مش بيفتح | الثيمات بتتحمّل وقت التشغيل: لو فيه خطأ، الشيل بيرجع Classic. شوف السبب في اللوج |
+| الكلمات مش بتظهر (Fizer / Android) | محتاجة نت. شغّل أغنية وانتظر ثواني. تتخزن في `~/.cache/macshell/lyrics` |
+| خطوط عربية ناقصة في الكلمات | `sudo pacman -S ttf-cairo ttf-tajawal noto-fonts-extra` (الأسماء ممكن تختلف) |
+| ثيم Morning & Evening: الإعدادات رجعت افتراضي | افتح Saved themes واعمل Load، والخانات محفوظة في `~/.config/dayshell/slots.json` |
+
+### اللوج لكل ثيم
+
+```bash
+qs -c MacShell log | grep xp        # Windows XP
+qs -c MacShell log | grep y2k       # Y2K / Windows 7
+qs -c MacShell log | grep win11     # Windows 11
+qs -c MacShell log | grep pebble    # Kaijoe
+qs -c MacShell log | grep apollo    # Apollo
+qs -c MacShell log | grep android   # Android 17
+qs -c MacShell log | grep nava      # Cute Chili
+qs -c MacShell log | grep day       # Morning & Evening
+qs -c MacShell log | grep audo      # Audo
+```
+
+لو بلّغت عن مشكلة، ابعت ناتج اللوج وإصدار Hyprland وQuickshell: `hyprctl version` و`qs --version`.
+
+---
+
+## 🙏 الشكر والترخيص
+
+- الأساس: [MacShell](https://github.com/0-ss/MacShell) · Liquid Glass shader ونواة الشيل.
+- تعديلات الثيمات وApollo وAndroid 17 وMorning & Evening: **OmarZendy**.
+- أيقونات macOS: [Scrimas/MacOS-Like](https://github.com/Scrimas/MacOS-Like).
+- أيقونات Windows 11 (GPL-3.0) ومؤشر AOSP (Apache-2.0)، وخط Smooch Sans (OFL)، وبيانات الإيموجي من [gemoji](https://github.com/github/gemoji) (MIT).
+
+> راجع ترخيص المشروع الأصلي قبل ما تنشر، وحط ملف `LICENSE` في الريبو.
+
+<div align="center">
+
+**لو عجبك المشروع، سيب نجمة ⭐**
+
+</div>
